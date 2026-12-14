@@ -1,7 +1,7 @@
 {
- "version": 6,
- "display": "6",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v6/EDOPro-TeamPlay-v6.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v6/update-v6.zip",
- "notes": "Mulcharmy Fuwalos (and other hand traps with 'for the rest of this turn' effects): every draw and the End Phase check now stay with the player who activated it. Activation limits such as 'only 1 other Mulcharmy this turn' apply to the whole team."
+ "version": 7,
+ "display": "7",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v7/EDOPro-TeamPlay-v7.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v7/update-v7.zip",
+ "notes": "Discord is back: the game shows a 'Playing' status in Discord again, and you can invite friends to online server rooms with Discord's Invite to Join / Ask to Join."
 }
