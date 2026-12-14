@@ -1,7 +1,7 @@
 {
- "version": 7,
- "display": "7",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v7/EDOPro-TeamPlay-v7.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v7/update-v7.zip",
- "notes": "Discord is back: the game shows a 'Playing' status in Discord again, and you can invite friends to online server rooms with Discord's Invite to Join / Ask to Join."
+ "version": 8,
+ "display": "8",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v8/EDOPro-TeamPlay-v8.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v8/update-v8.zip",
+ "notes": "Discord fix: older versions had saved 'Discord integration: off' in everyone's settings, so v7 never connected. v8 turns it back on once after updating; after that your choice in Settings is kept."
 }
