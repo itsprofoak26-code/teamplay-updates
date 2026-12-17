@@ -1,7 +1,7 @@
 {
- "version": 8,
- "display": "8",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v8/EDOPro-TeamPlay-v8.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v8/update-v8.zip",
- "notes": "Discord fix: older versions had saved 'Discord integration: off' in everyone's settings, so v7 never connected. v8 turns it back on once after updating; after that your choice in Settings is kept."
+ "version": 9,
+ "display": "9",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v9/EDOPro-TeamPlay-v9.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v9/update-v9.zip",
+ "notes": "New: Undo - the team whose turn it is can ask to undo its last action; the opponents accept or reject. New: 'Partner prompts' button - turn it off to only see your own prompts (the duel waits for your teammate on theirs; after 30 seconds their prompt is passed to you)."
 }
