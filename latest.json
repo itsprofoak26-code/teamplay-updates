@@ -1,7 +1,7 @@
 {
- "version": 9,
- "display": "9",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v9/EDOPro-TeamPlay-v9.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v9/update-v9.zip",
- "notes": "New: Undo - the team whose turn it is can ask to undo its last action; the opponents accept or reject. New: 'Partner prompts' button - turn it off to only see your own prompts (the duel waits for your teammate on theirs; after 30 seconds their prompt is passed to you)."
+ "version": 10,
+ "display": "10",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v10/EDOPro-TeamPlay-v10.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v10/update-v10.zip",
+ "notes": "Tidier buttons: in Team duels the Partner and Undo buttons now fit in the button column above the card text, with the chain, Hand and Cancel/Finish buttons in one even stack."
 }
