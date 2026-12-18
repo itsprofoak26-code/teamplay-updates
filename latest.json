@@ -1,7 +1,7 @@
 {
- "version": 10,
- "display": "10",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v10/EDOPro-TeamPlay-v10.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v10/update-v10.zip",
- "notes": "Tidier buttons: in Team duels the Partner and Undo buttons now fit in the button column above the card text, with the chain, Hand and Cancel/Finish buttons in one even stack."
+ "version": 11,
+ "display": "11",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v11/EDOPro-TeamPlay-v11.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v11/update-v11.zip",
+ "notes": "Fixes: Partner prompts OFF now hides your teammate's prompts (passing a chain window no longer made you the owner of their prompts). Pot of Duality and similar cards now ask whose Deck before taking its top cards, so the revealed cards are the ones used."
 }
