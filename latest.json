@@ -1,7 +1,7 @@
 {
- "version": 12,
- "display": "12",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v12/EDOPro-TeamPlay-v12.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v12/update-v12.zip",
- "notes": "New: Undo in Test Hand - goes back to before your last action (same shuffle and draws), press again to go further back."
+ "version": 13,
+ "display": "13",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v13/EDOPro-TeamPlay-v13.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v13/update-v13.zip",
+ "notes": "Fix: the Undo button no longer stays on screen after leaving Test Hand."
 }
