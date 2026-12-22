@@ -1,7 +1,7 @@
 {
- "version": 13,
- "display": "13",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v13/EDOPro-TeamPlay-v13.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v13/update-v13.zip",
- "notes": "Fix: the Undo button no longer stays on screen after leaving Test Hand."
+ "version": 14,
+ "display": "14",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v14/EDOPro-TeamPlay-v14.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v14/update-v14.zip",
+ "notes": "Team Play practice: host a Team Play room with 0 players on the second team to practise as a team of 1-3 (no rock-paper-scissors; your team picks first or second; the empty side passes its turns and can't lose). Teams of 3 (3v3, 3v2...): each player draws 1 per turn, duelist choices offer all three players, the Hand button cycles through every teammate, and the third player's Deck and Extra Deck piles are shown in green."
 }
