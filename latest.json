@@ -1,7 +1,7 @@
 {
- "version": 16,
- "display": "16",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v16/EDOPro-TeamPlay-v16.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v16/update-v16.zip",
- "notes": "Fixes: cards and piles no longer keep glowing after the chance to activate them has passed, a late 'No' no longer skips the next prompt when a teammate answered first, and the Special Summon menu from the Extra Deck player list stays open when you move the mouse. Everyone should update."
+ "version": 17,
+ "display": "17",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v17/EDOPro-TeamPlay-v17.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v17/update-v17.zip",
+ "notes": "Card updates: Beyond the Brave and Glorious Victors cards are now marked as released in the TCG, and the old duplicate copies of 33 Glorious Victors cards are gone. Everyone in a room should update, because the host's game checks the decks."
 }
