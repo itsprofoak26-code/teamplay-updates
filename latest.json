@@ -1,7 +1,7 @@
 {
- "version": 15,
- "display": "15",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v15/EDOPro-TeamPlay-v15.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v15/update-v15.zip",
- "notes": "Extra Decks: each team now has one pile, and clicking it lists the players so you can open any of theirs (a star marks one with a usable card). All hands view shows every card with 3 players. Fixes for a crash when hovering the opponent's LP bar in 3 vs 0, and a possible crash after a surrender."
+ "version": 16,
+ "display": "16",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v16/EDOPro-TeamPlay-v16.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v16/update-v16.zip",
+ "notes": "Fixes: cards and piles no longer keep glowing after the chance to activate them has passed, a late 'No' no longer skips the next prompt when a teammate answered first, and the Special Summon menu from the Extra Deck player list stays open when you move the mouse. Everyone should update."
 }
