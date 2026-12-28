@@ -1,7 +1,7 @@
 {
- "version": 17,
- "display": "17",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v17/EDOPro-TeamPlay-v17.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v17/update-v17.zip",
- "notes": "Card updates: Beyond the Brave and Glorious Victors cards are now marked as released in the TCG, and the old duplicate copies of 33 Glorious Victors cards are gone. Everyone in a room should update, because the host's game checks the decks."
+ "version": 18,
+ "display": "18",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v18/EDOPro-TeamPlay-v18.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v18/update-v18.zip",
+ "notes": "Restrictions like 'you cannot Special Summon this turn, except...' now lock only the duelist who used the card (and teammates who helped pay), not the whole team. Teammates can still use a locked player's monsters for summons the lock allows. Locked cards show a padlock: hover to read the restrictions. Hosting has a new Mode menu that starts on Team Play. Everyone in a room needs v18."
 }
