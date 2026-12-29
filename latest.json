@@ -1,7 +1,7 @@
 {
- "version": 19,
- "display": "19",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v19/EDOPro-TeamPlay-v19.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v19/update-v19.zip",
- "notes": "New: 3-way Team Play. Three teams of 1 to 3 duelists on one triangle board: LAN > Host > Mode > 3-way. Battle Tokens protect a team that was attacked from direct attacks until the attacker's next turn. The Mode menu starts on Team Play. Fixed: replays crashed when started at a later turn or stepped back; Old Replay Mode crashed or stopped early in Team Play; a card list could stay stuck on screen after your teammate answered; 'The duel ended' could show twice. Everyone in a room needs v19."
+ "version": 20,
+ "display": "20",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v20/EDOPro-TeamPlay-v20.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v20/update-v20.zip",
+ "notes": "New: 4-way Team Play. Four teams of 1 to 3 duelists on one square board: LAN > Host > Mode > 4-way. In 3-way and 4-way every team now rolls a die: the highest roll picks who goes first, then turns go clockwise, and teams tied for the highest roll again. New: a Mac version (early, please report problems); see the download page for how to install it. Fixed: when teammates answered at almost the same time, the late answer could count for the next question or end the duel in a draw; when a team gave up while choosing cards, the next team could be asked instead and see their cards. Everyone in a room needs v20."
 }
