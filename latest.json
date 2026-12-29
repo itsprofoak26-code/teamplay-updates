@@ -1,7 +1,7 @@
 {
- "version": 18,
- "display": "18",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v18/EDOPro-TeamPlay-v18.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v18/update-v18.zip",
- "notes": "Restrictions like 'you cannot Special Summon this turn, except...' now lock only the duelist who used the card (and teammates who helped pay), not the whole team. Teammates can still use a locked player's monsters for summons the lock allows. Locked cards show a padlock: hover to read the restrictions. Hosting has a new Mode menu that starts on Team Play. Everyone in a room needs v18."
+ "version": 19,
+ "display": "19",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v19/EDOPro-TeamPlay-v19.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v19/update-v19.zip",
+ "notes": "New: 3-way Team Play. Three teams of 1 to 3 duelists on one triangle board: LAN > Host > Mode > 3-way. Battle Tokens protect a team that was attacked from direct attacks until the attacker's next turn. The Mode menu starts on Team Play. Fixed: replays crashed when started at a later turn or stepped back; Old Replay Mode crashed or stopped early in Team Play; a card list could stay stuck on screen after your teammate answered; 'The duel ended' could show twice. Everyone in a room needs v19."
 }
