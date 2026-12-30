@@ -1,7 +1,7 @@
 {
- "version": 21,
- "display": "21",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v21/EDOPro-TeamPlay-v21.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v21/update-v21.zip",
- "notes": "3-way and 4-way: a card can now be used when only one opponent meets its condition, and it then only affects the opponents who do (for example Evenly Matched against one full and one empty field). Nibiru tributes everyone's monsters, and each opposing team that lost any gets its own Token based on what it lost. New: zoom and move the board, or view the full field or just one team's field. Fixed: in Team Play, Droll & Lock Bird and similar cards could hit the wrong player of the opposing team; Partner: OFF now hides your teammate's prompts. Everyone in a room needs v21."
+ "version": 22,
+ "display": "22",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v22/EDOPro-TeamPlay-v22.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v22/update-v22.zip",
+ "notes": "Fixed very low FPS, worst in 4-way with 3 players per team. 3-way and 4-way: the highest dice roll now picks the whole turn order. Cards that return to a hand, Deck or Extra Deck go straight to their owner without asking. PCs with two graphics chips use the fast one. Everyone in a room needs v22."
 }
