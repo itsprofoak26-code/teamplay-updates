@@ -1,7 +1,7 @@
 {
- "version": 20,
- "display": "20",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v20/EDOPro-TeamPlay-v20.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v20/update-v20.zip",
- "notes": "New: 4-way Team Play. Four teams of 1 to 3 duelists on one square board: LAN > Host > Mode > 4-way. In 3-way and 4-way every team now rolls a die: the highest roll picks who goes first, then turns go clockwise, and teams tied for the highest roll again. New: a Mac version (early, please report problems); see the download page for how to install it. Fixed: when teammates answered at almost the same time, the late answer could count for the next question or end the duel in a draw; when a team gave up while choosing cards, the next team could be asked instead and see their cards. Everyone in a room needs v20."
+ "version": 21,
+ "display": "21",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v21/EDOPro-TeamPlay-v21.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v21/update-v21.zip",
+ "notes": "3-way and 4-way: a card can now be used when only one opponent meets its condition, and it then only affects the opponents who do (for example Evenly Matched against one full and one empty field). Nibiru tributes everyone's monsters, and each opposing team that lost any gets its own Token based on what it lost. New: zoom and move the board, or view the full field or just one team's field. Fixed: in Team Play, Droll & Lock Bird and similar cards could hit the wrong player of the opposing team; Partner: OFF now hides your teammate's prompts. Everyone in a room needs v21."
 }
