@@ -1,7 +1,7 @@
 {
- "version": 22,
- "display": "22",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v22/EDOPro-TeamPlay-v22.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v22/update-v22.zip",
- "notes": "Fixed very low FPS, worst in 4-way with 3 players per team. 3-way and 4-way: the highest dice roll now picks the whole turn order. Cards that return to a hand, Deck or Extra Deck go straight to their owner without asking. PCs with two graphics chips use the fast one. Everyone in a room needs v22."
+ "version": 23,
+ "display": "23",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v23/EDOPro-TeamPlay-v23.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v23/update-v23.zip",
+ "notes": "3-way and 4-way: a team now loses its Battle Token in its own End Phase, whoever attacked it. The host should have v23 for this to apply."
 }
