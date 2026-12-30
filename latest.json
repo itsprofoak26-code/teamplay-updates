@@ -1,7 +1,7 @@
 {
- "version": 23,
- "display": "23",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v23/EDOPro-TeamPlay-v23.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v23/update-v23.zip",
- "notes": "3-way and 4-way: a team now loses its Battle Token in its own End Phase, whoever attacked it. The host should have v23 for this to apply."
+ "version": 24,
+ "display": "24",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v24/EDOPro-TeamPlay-v24.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v24/update-v24.zip",
+ "notes": "Undo no longer crashes after players have left, and happens at once (the host can choose to ask the opponents). Chain: OFF goes back to normal on your turn. Point at a team's name to see its total ATK and restrictions. 3-way and 4-way: a team that is out leaves its Graveyard and banished cards, and Droll & Lock Bird and similar cards work against every team. Everyone in a room needs v24."
 }
