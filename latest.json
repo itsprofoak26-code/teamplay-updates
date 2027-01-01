@@ -1,7 +1,7 @@
 {
- "version": 24,
- "display": "24",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v24/EDOPro-TeamPlay-v24.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v24/update-v24.zip",
- "notes": "Undo no longer crashes after players have left, and happens at once (the host can choose to ask the opponents). Chain: OFF goes back to normal on your turn. Point at a team's name to see its total ATK and restrictions. 3-way and 4-way: a team that is out leaves its Graveyard and banished cards, and Droll & Lock Bird and similar cards work against every team. Everyone in a room needs v24."
+ "version": 25,
+ "display": "25",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v25/EDOPro-TeamPlay-v25.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v25/update-v25.zip",
+ "notes": "Fixed: the game no longer crashes when somebody presses Undo while you look through an Extra Deck, GY or banished pile. The timer keeps running through an undo. Your own face-down banished cards stay visible to you after an undo. If antivirus blocks an update, the old version stays and the game tells you. Everyone in a room should update."
 }
