@@ -2,7 +2,7 @@
 # Installs EDOPro Team Play in ~/Applications/EDOPro-TeamPlay, or repairs the copy that is there.
 # Your settings, decks and replays are kept.
 set -e
-url="https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v25/EDOPro-TeamPlay-v25-mac.zip"
+url="https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v26/EDOPro-TeamPlay-v26-mac.zip"
 dir="$HOME/Applications/EDOPro-TeamPlay"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT

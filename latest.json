@@ -1,7 +1,7 @@
 {
- "version": 25,
- "display": "25",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v25/EDOPro-TeamPlay-v25.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v25/update-v25.zip",
- "notes": "Fixed: the game no longer crashes when somebody presses Undo while you look through an Extra Deck, GY or banished pile. The timer keeps running through an undo. Your own face-down banished cards stay visible to you after an undo. If antivirus blocks an update, the old version stays and the game tells you. Everyone in a room should update."
+ "version": 26,
+ "display": "26",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v26/EDOPro-TeamPlay-v26.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v26/update-v26.zip",
+ "notes": "Fixed: in 3-way and 4-way, when a card lets your opponent choose, the player whose cards they are now chooses (e.g. Exosister Betrayal). Returned cards go straight back to their owner's hand, Deck or Extra Deck without asking. In team games, 'Use this effect?' goes to the player whose card it is. The host needs this version; everyone in a room should update."
 }
