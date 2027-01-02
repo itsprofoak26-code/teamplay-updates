@@ -1,7 +1,7 @@
 {
- "version": 27,
- "display": "27",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v27/EDOPro-TeamPlay-v27.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v27/update-v27.zip",
- "notes": "Fixed in 3-way and 4-way: cards that say 'each player can' or 'your opponent can' now work for every team that says yes (e.g. Dark Magical Curtain). Cards that count what both players did now count every team, so Verre, the Maid of Endymion can be used by the third and fourth team too, and Final Countdown can win. Fixed: a duel could freeze when a team gave up in the middle of choosing cards. The host needs this version; everyone in a room should update."
+ "version": 28,
+ "display": "28",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v28/EDOPro-TeamPlay-v28.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v28/update-v28.zip",
+ "notes": "Fixed: battle restrictions now apply to the whole team. After S:P Little Knight's effect, for example, a teammate's monsters can no longer attack directly either. The same goes for every 'your monsters cannot attack' effect, and for cards you can only use if you did not attack this turn. Point at a team's name to see when it cannot attack directly. The host needs this version; everyone in a room should update."
 }
