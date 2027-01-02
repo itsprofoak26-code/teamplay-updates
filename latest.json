@@ -1,7 +1,7 @@
 {
- "version": 26,
- "display": "26",
- "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v26/EDOPro-TeamPlay-v26.zip",
- "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v26/update-v26.zip",
- "notes": "Fixed: in 3-way and 4-way, when a card lets your opponent choose, the player whose cards they are now chooses (e.g. Exosister Betrayal). Returned cards go straight back to their owner's hand, Deck or Extra Deck without asking. In team games, 'Use this effect?' goes to the player whose card it is. The host needs this version; everyone in a room should update."
+ "version": 27,
+ "display": "27",
+ "install": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v27/EDOPro-TeamPlay-v27.zip",
+ "update": "https://github.com/itsprofoak26-code/teamplay-updates/releases/download/v27/update-v27.zip",
+ "notes": "Fixed in 3-way and 4-way: cards that say 'each player can' or 'your opponent can' now work for every team that says yes (e.g. Dark Magical Curtain). Cards that count what both players did now count every team, so Verre, the Maid of Endymion can be used by the third and fourth team too, and Final Countdown can win. Fixed: a duel could freeze when a team gave up in the middle of choosing cards. The host needs this version; everyone in a room should update."
 }
